@@ -2,7 +2,7 @@ using System.Buffers.Binary;
 using System.IO.Compression;
 using System.Text;
 
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>A picture of 16 colours, the first of which is transparent.</summary>
 /// <param name="Pixels">The colour of each pixel, line by line.</param>

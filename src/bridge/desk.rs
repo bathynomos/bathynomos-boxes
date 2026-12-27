@@ -2,15 +2,15 @@
 
 use std::pin::Pin;
 
+use bathynomos_controller::buttons::{Button, Device};
+use bathynomos_controller::labels::Labels;
+use bathynomos_controller::{Change, Heard};
+use bathynomos_design::bridge::ffi::{ButtonLabels, Direction as DesignDirection};
+use bathynomos_design::navigation::Direction;
+use bathynomos_design::text_entry::{HardwareKey, Input, TextEntryView, TouchPhase, char_index};
 use cxx::UniquePtr;
 use cxx_qt::{CxxQtType, Threading};
 use cxx_qt_lib::{QString, QStringList};
-use hearth_controller::buttons::{Button, Device};
-use hearth_controller::labels::Labels;
-use hearth_controller::{Change, Heard};
-use hearth_design::bridge::ffi::{ButtonLabels, Direction as DesignDirection};
-use hearth_design::navigation::Direction;
-use hearth_design::text_entry::{HardwareKey, Input, TextEntryView, TouchPhase, char_index};
 use tracing::error;
 
 use crate::bridge::view::{self, View};
@@ -19,7 +19,7 @@ use crate::keeper::Failure;
 use crate::shelf;
 use crate::table::{News, Outcome, Table, Tell};
 
-#[cxx_qt::bridge(namespace = "hearth::boxes")]
+#[cxx_qt::bridge(namespace = "bathynomos::boxes")]
 pub mod ffi {
     // SAFETY: types from cxx-qt-lib, declared with the headers that define
     // them.
@@ -33,17 +33,17 @@ pub mod ffi {
         type QMap_QString_QVariant = cxx_qt_lib::QMap<cxx_qt_lib::QMapPair_QString_QVariant>;
     }
 
-    // SAFETY: a QObject of `Hearth.Design`, declared with its header.
-    #[namespace = "hearth"]
+    // SAFETY: a QObject of `BathynomOS.Design`, declared with its header.
+    #[namespace = "bathynomos"]
     unsafe extern "C++" {
-        include!("hearth-design/src/text_entry_bridge.cxxqt.h");
-        type TextEntryView = hearth_design::text_entry::TextEntryView;
+        include!("bathynomos-design/src/text_entry_bridge.cxxqt.h");
+        type TextEntryView = bathynomos_design::text_entry::TextEntryView;
     }
 
     // SAFETY: the factory is defined in cpp/window.cpp with this signature; it
     // only constructs the object.
     unsafe extern "C++" {
-        include!("hearth-boxes/window.h");
+        include!("bathynomos-boxes/window.h");
         #[rust_name = "new_desk"]
         fn newDesk(setup: DeskSetup) -> UniquePtr<Desk>;
     }
@@ -56,10 +56,10 @@ pub mod ffi {
     // The enums of the view, reached in QML as `Boxes.<value>`; the names of
     // the values are unique across them.
     #[qml_element]
-    qnamespace!("hearth::Boxes");
+    qnamespace!("bathynomos::Boxes");
 
     #[qenum]
-    #[namespace = "hearth::Boxes"]
+    #[namespace = "bathynomos::Boxes"]
     enum Page {
         Nowhere,
         Folders,
@@ -82,7 +82,7 @@ pub mod ffi {
 
     /// What stands over the page.
     #[qenum]
-    #[namespace = "hearth::Boxes"]
+    #[namespace = "bathynomos::Boxes"]
     enum Over {
         NothingOver,
         Options,
@@ -94,7 +94,7 @@ pub mod ffi {
 
     /// What the player waits for.
     #[qenum]
-    #[namespace = "hearth::Boxes"]
+    #[namespace = "bathynomos::Boxes"]
     enum Waiting {
         NotWaiting,
         Looking,
@@ -105,7 +105,7 @@ pub mod ffi {
 
     /// Those that a key can stand for.
     #[qenum]
-    #[namespace = "hearth::Boxes"]
+    #[namespace = "bathynomos::Boxes"]
     enum Button {
         Up,
         Down,

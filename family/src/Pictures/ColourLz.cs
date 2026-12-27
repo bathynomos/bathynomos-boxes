@@ -1,4 +1,4 @@
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>The compression of the games of generation 2.</summary>
 internal static class ColourLz

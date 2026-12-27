@@ -9,7 +9,7 @@ publish.workspace = true
 [dependencies]
 anyhow.workspace = true
 clap.workspace = true
-hearth-linguist.workspace = true
+bathynomos-linguist.workspace = true
 
 [lints]
 workspace = true

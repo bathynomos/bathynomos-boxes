@@ -11,8 +11,8 @@ mod sort;
 
 use std::path::{Path, PathBuf};
 
-use hearth_controller::buttons::Button;
-use hearth_design::text_entry::{Arrangement, Input};
+use bathynomos_controller::buttons::Button;
+use bathynomos_design::text_entry::{Arrangement, Input};
 
 pub use boxes::{Act, Boxes, COLUMNS, Cell, Hand, Note, Side};
 pub use edit::{Editor, Line, lines};

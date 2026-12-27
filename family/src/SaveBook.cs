@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 /// <summary>The save of a game, whose boxes can be read and changed.</summary>
 internal sealed class SaveBook

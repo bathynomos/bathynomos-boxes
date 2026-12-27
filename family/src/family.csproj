@@ -1,8 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <AssemblyName>hearth-boxes-family</AssemblyName>
-    <RootNamespace>Hearth.Boxes.Family</RootNamespace>
+    <AssemblyName>bathynomos-boxes-family</AssemblyName>
+    <RootNamespace>BathynomOS.Boxes.Family</RootNamespace>
     <RuntimeIdentifiers>linux-x64;linux-arm64</RuntimeIdentifiers>
     <PublishAot>true</PublishAot>
     <!-- PKHeX.Core brings a few methods that only its debugging uses and that a native program cannot have. -->
@@ -12,6 +12,6 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="PKHeX.Core" Version="26.12.2" />
-    <InternalsVisibleTo Include="hearth-boxes-family-tests" />
+    <InternalsVisibleTo Include="bathynomos-boxes-family-tests" />
   </ItemGroup>
 </Project>

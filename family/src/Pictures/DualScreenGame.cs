@@ -2,7 +2,7 @@ using System.Buffers.Binary;
 using System.Text;
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>The games of generation 4, and what those of generation 5 share with them.</summary>
 internal static class DualScreenGame

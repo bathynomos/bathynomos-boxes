@@ -1,7 +1,7 @@
 using System.Buffers.Binary;
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family.Tests;
+namespace BathynomOS.Boxes.Family.Tests;
 
 /// <summary>
 /// Saves with nothing in them but the marks that tell the games apart, built here so that no save of a real game is

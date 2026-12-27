@@ -4,10 +4,10 @@ use std::path::Path;
 
 use clap::{Parser, Subcommand};
 
-const PROGRAM: &str = "hearth-boxes";
+const PROGRAM: &str = "bathynomos-boxes";
 
 #[derive(Parser)]
-#[command(about = "Hearth Boxes developer tasks")]
+#[command(about = "BathynomOS Boxes developer tasks")]
 struct Cli {
     #[command(subcommand)]
     command: Task,
@@ -32,7 +32,7 @@ enum Translations {
 fn main() -> anyhow::Result<()> {
     let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("..");
     match Cli::parse().command {
-        Task::Translations(Translations::Update) => hearth_linguist::update(&root, PROGRAM),
-        Task::Translations(Translations::Check) => hearth_linguist::check(&root, PROGRAM),
+        Task::Translations(Translations::Update) => bathynomos_linguist::update(&root, PROGRAM),
+        Task::Translations(Translations::Check) => bathynomos_linguist::check(&root, PROGRAM),
     }
 }

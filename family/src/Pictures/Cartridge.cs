@@ -1,7 +1,7 @@
 using System.Buffers.Binary;
 using System.Text;
 
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>What the games of the first two generations share: a cartridge that the console sees one bank at a time.</summary>
 internal static class Cartridge

@@ -4,13 +4,13 @@ use std::error::Error as StdError;
 use std::fs;
 use std::path::{Path, PathBuf};
 
-use hearth_boxes::collection::EntryId;
-use hearth_boxes::family::{NameRefusal, Refusal, Trait};
-use hearth_boxes::session::{
+use bathynomos_boxes::collection::EntryId;
+use bathynomos_boxes::family::{NameRefusal, Refusal, Trait};
+use bathynomos_boxes::session::{
     self, ArrivedAt, Blocked, BoxPlace, Edit, IfEarlier, Journey, Place, Session, Slot, Stayed,
 };
-use hearth_boxes::shown::{Destination, Shown};
-use hearth_boxes::vault;
+use bathynomos_boxes::shown::{Destination, Shown};
+use bathynomos_boxes::vault;
 
 use crate::table::{Save, Table, TestFamily, text};
 

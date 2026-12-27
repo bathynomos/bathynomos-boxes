@@ -1,8 +1,8 @@
 using System.Text.Json;
-using Hearth.Boxes.Family.Pictures;
+using BathynomOS.Boxes.Family.Pictures;
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 internal static class Service
 {

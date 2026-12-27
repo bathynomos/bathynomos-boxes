@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family.Tests;
+namespace BathynomOS.Boxes.Family.Tests;
 
 /// <summary>Creatures made up for the tests, each with a value of its own in every field.</summary>
 internal static class Specimen

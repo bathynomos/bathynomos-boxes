@@ -1,14 +1,14 @@
 //! Takes a creature from one save to another with the program of the family, which
-//! `HEARTH_BOXES_FAMILY` is the path of.
+//! `BATHYNOMOS_BOXES_FAMILY` is the path of.
 
 use std::env;
 use std::error::Error;
 use std::fs::{self, Permissions};
 use std::os::unix::fs::PermissionsExt;
 
-use hearth_boxes::family::{BoxContent, Bytes, Creature, Family, Program, Request};
-use hearth_boxes::session::{BoxPlace, COLLECTION, Place, Session, Slot};
-use hearth_boxes::vault::Vault;
+use bathynomos_boxes::family::{BoxContent, Bytes, Creature, Family, Program, Request};
+use bathynomos_boxes::session::{BoxPlace, COLLECTION, Place, Session, Slot};
+use bathynomos_boxes::vault::Vault;
 use tempfile::TempDir;
 
 const SECTOR: usize = 0x1000;
@@ -57,7 +57,8 @@ fn creature() -> Creature {
 #[test]
 #[ignore = "needs the program of the family"]
 fn a_creature_goes_from_one_save_to_another_and_back() -> Result<(), Box<dyn Error>> {
-    let program = env::var_os("HEARTH_BOXES_FAMILY").ok_or("HEARTH_BOXES_FAMILY is not set")?;
+    let program =
+        env::var_os("BATHYNOMOS_BOXES_FAMILY").ok_or("BATHYNOMOS_BOXES_FAMILY is not set")?;
     let directory = TempDir::new()?;
     let (emerald, ruby) = (
         directory.path().join("emerald.sav"),

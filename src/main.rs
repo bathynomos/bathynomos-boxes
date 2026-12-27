@@ -1,4 +1,4 @@
-//! hearth-boxes: shows the boxes of the player beside those of their games,
+//! bathynomos-boxes: shows the boxes of the player beside those of their games,
 //! and moves creatures between them, driven with a controller.
 
 use std::env;
@@ -7,16 +7,16 @@ use std::path::PathBuf;
 use std::process::ExitCode;
 
 use anyhow::{Context, anyhow};
+use bathynomos_boxes::bridge::{self, window, window::Window};
+use bathynomos_boxes::family::Program;
+use bathynomos_boxes::files::Directories;
+use bathynomos_boxes::keeper::{Failure, Keeper};
+use bathynomos_boxes::session::{self, COLLECTION, Session};
+use bathynomos_boxes::table::Table;
+use bathynomos_boxes::vault::{self, Vault};
+use bathynomos_controller::buttons::Button;
 use clap::Parser;
 use cxx_qt_lib::QGuiApplication;
-use hearth_boxes::bridge::{self, window, window::Window};
-use hearth_boxes::family::Program;
-use hearth_boxes::files::Directories;
-use hearth_boxes::keeper::{Failure, Keeper};
-use hearth_boxes::session::{self, COLLECTION, Session};
-use hearth_boxes::table::Table;
-use hearth_boxes::vault::{self, Vault};
-use hearth_controller::buttons::Button;
 use tracing::{error, info};
 use tracing_subscriber::EnvFilter;
 
@@ -24,7 +24,7 @@ use tracing_subscriber::EnvFilter;
 // source text.
 include!(concat!(env!("OUT_DIR"), "/translations.rs"));
 
-const FAMILY: &str = "hearth-boxes-family";
+const FAMILY: &str = "bathynomos-boxes-family";
 
 #[derive(Debug, Parser)]
 #[command(version, about)]
@@ -105,8 +105,8 @@ fn run(cli: Cli) -> anyhow::Result<i32> {
         .ok_or_else(|| anyhow!("the window is gone"))?;
     // On the console, which has this socket, a controller already confirms with
     // the button that the player expects.
-    let follows_labels = env::var_os("HEARTH_APP").is_none();
-    hearth_controller::listen(&BUTTONS, follows_labels, listener)
+    let follows_labels = env::var_os("BATHYNOMOS_APP").is_none();
+    bathynomos_controller::listen(&BUTTONS, follows_labels, listener)
         .context("cannot listen to the controllers")?;
     let app = app
         .as_mut()

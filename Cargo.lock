@@ -74,6 +74,68 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6"
 
 [[package]]
+name = "bathynomos-boxes"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "base64",
+ "bathynomos-controller",
+ "bathynomos-design",
+ "bathynomos-qt-build",
+ "clap",
+ "cxx",
+ "cxx-qt",
+ "cxx-qt-build",
+ "cxx-qt-lib",
+ "jiff",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tempfile",
+ "thiserror 2.0.24",
+ "tracing",
+ "tracing-subscriber",
+ "unicode-normalization",
+]
+
+[[package]]
+name = "bathynomos-controller"
+version = "0.0.0"
+dependencies = [
+ "gilrs",
+ "tracing",
+]
+
+[[package]]
+name = "bathynomos-design"
+version = "0.0.0"
+dependencies = [
+ "bathynomos-qt-build",
+ "cxx",
+ "cxx-qt",
+ "cxx-qt-build",
+ "cxx-qt-lib",
+ "serde",
+]
+
+[[package]]
+name = "bathynomos-linguist"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "roxmltree",
+ "tempfile",
+]
+
+[[package]]
+name = "bathynomos-qt-build"
+version = "0.0.0"
+dependencies = [
+ "bathynomos-linguist",
+ "cc",
+]
+
+[[package]]
 name = "bitflags"
 version = "2.13.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -501,72 +563,6 @@ name = "hashbrown"
 version = "0.17.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
-
-[[package]]
-name = "hearth-boxes"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "base64",
- "clap",
- "cxx",
- "cxx-qt",
- "cxx-qt-build",
- "cxx-qt-lib",
- "hearth-controller",
- "hearth-design",
- "hearth-qt-build",
- "jiff",
- "serde",
- "serde_json",
- "sha2",
- "tempfile",
- "thiserror 2.0.24",
- "tracing",
- "tracing-subscriber",
- "unicode-normalization",
-]
-
-[[package]]
-name = "hearth-controller"
-version = "0.0.0"
-source = "git+https://github.com/hearth-console/hearth?rev=0e080066bf4ffc381261d547667cfc4fd6ece242#0e080066bf4ffc381261d547667cfc4fd6ece242"
-dependencies = [
- "gilrs",
- "tracing",
-]
-
-[[package]]
-name = "hearth-design"
-version = "0.0.0"
-source = "git+https://github.com/hearth-console/hearth?rev=0e080066bf4ffc381261d547667cfc4fd6ece242#0e080066bf4ffc381261d547667cfc4fd6ece242"
-dependencies = [
- "cxx",
- "cxx-qt",
- "cxx-qt-build",
- "cxx-qt-lib",
- "hearth-qt-build",
- "serde",
-]
-
-[[package]]
-name = "hearth-linguist"
-version = "0.0.0"
-source = "git+https://github.com/hearth-console/hearth?rev=0e080066bf4ffc381261d547667cfc4fd6ece242#0e080066bf4ffc381261d547667cfc4fd6ece242"
-dependencies = [
- "anyhow",
- "roxmltree",
- "tempfile",
-]
-
-[[package]]
-name = "hearth-qt-build"
-version = "0.0.0"
-source = "git+https://github.com/hearth-console/hearth?rev=0e080066bf4ffc381261d547667cfc4fd6ece242#0e080066bf4ffc381261d547667cfc4fd6ece242"
-dependencies = [
- "cc",
- "hearth-linguist",
-]
 
 [[package]]
 name = "heck"
@@ -1450,8 +1446,8 @@ name = "xtask"
 version = "0.0.0"
 dependencies = [
  "anyhow",
+ "bathynomos-linguist",
  "clap",
- "hearth-linguist",
 ]
 
 [[package]]

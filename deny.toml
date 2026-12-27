@@ -21,10 +21,10 @@ confidence-threshold = 0.9
 [bans]
 multiple-versions = "warn"
 wildcards = "deny"
-# Hearth's crates, which are not on crates.io, are pinned by revision.
+# BathynomOS's crates, which are not on crates.io, are pinned by revision.
 allow-wildcard-paths = true
 
 [sources]
 unknown-registry = "deny"
 unknown-git = "deny"
-allow-git = ["https://github.com/hearth-console/hearth"]
+allow-git = ["https://github.com/bathynomos/bathynomos"]

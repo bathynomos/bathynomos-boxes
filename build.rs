@@ -1,5 +1,5 @@
 //! Builds the Qt side: the cxx and cxx-qt bridges, the C++ window and the
-//! `Hearth.Boxes` QML module.
+//! `BathynomOS.Boxes` QML module.
 //!
 //! Qt is found through qmake: `QMAKE`, or `qmake6` or `qmake` on `PATH`.
 
@@ -9,13 +9,13 @@ use std::fs;
 use cxx_qt_build::{CxxQtBuilder, QmlFile, QmlModule};
 
 fn main() -> Result<(), Box<dyn Error>> {
-    hearth_qt_build::forget_types_of_last_build("Hearth.Boxes")?;
-    hearth_qt_build::compile_translations()?;
+    bathynomos_qt_build::forget_types_of_last_build("BathynomOS.Boxes")?;
+    bathynomos_qt_build::compile_translations()?;
     println!("cargo:rerun-if-changed=qml");
-    let mut module = QmlModule::new("Hearth.Boxes")
+    let mut module = QmlModule::new("BathynomOS.Boxes")
         .depend("QtQuick")
-        .depend("Hearth.Design");
-    for entry in fs::read_dir("qml/Hearth/Boxes")? {
+        .depend("BathynomOS.Design");
+    for entry in fs::read_dir("qml/BathynomOS/Boxes")? {
         let path = entry?.path();
         let is_singleton = fs::read_to_string(&path)?.starts_with("pragma Singleton");
         module = module.qml_file(QmlFile::from(path).singleton(is_singleton));

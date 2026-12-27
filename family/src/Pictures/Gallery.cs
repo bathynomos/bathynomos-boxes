@@ -1,4 +1,4 @@
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>The picture of a creature in a game.</summary>
 internal sealed record Portrait(int Number, int Form, bool Shiny, Picture Picture)

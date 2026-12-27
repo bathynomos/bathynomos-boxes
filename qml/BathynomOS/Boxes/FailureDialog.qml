@@ -1,0 +1,93 @@
+import QtQuick
+import BathynomOS.Design
+import BathynomOS.Boxes
+
+// Something could not be done, and nothing was lost.
+DialogLayer {
+    id: root
+
+    required property Desk desk
+
+    // Kept while the dialog fades out.
+    property string failure
+    property string saves
+
+    function follow() {
+        if (shown) {
+            failure = desk.failure;
+            saves = desk.givenUp.join(", ");
+        }
+    }
+
+    shown: desk.over === Boxes.Failed
+    active: shown
+    buttonLabels: desk.buttonLabels
+    hints: []
+    onShownChanged: follow()
+
+    UiText {
+        width: parent.width
+        wrapMode: Text.Wrap
+        metrics: root.metrics
+        textStyle: UiText.Title
+        text: {
+            switch (root.failure) {
+            case "folder":
+                return qsTr("This folder can't be opened");
+            case "game":
+                return qsTr("This save can't be opened");
+            case "open":
+                return qsTr("This game is already open");
+            case "absent":
+                return qsTr("A save is not there any more");
+            case "busy":
+                return qsTr("Boxes is already open");
+            case "boxes":
+                return qsTr("Your boxes can't be read");
+            case "changed":
+                return qsTr("The game was played in the meantime");
+            case "unfinished":
+                return qsTr("A former change could not be finished");
+            default:
+                return qsTr("Something went wrong");
+            }
+        }
+    }
+
+    UiText {
+        width: parent.width
+        wrapMode: Text.Wrap
+        metrics: root.metrics
+        color: Tokens.textSecondary
+        text: {
+            switch (root.failure) {
+            case "folder":
+                return qsTr("It may be on a drive that is not there any more. Choose another one.");
+            case "game":
+                return qsTr("Its file is not one that this application knows. It was not touched.");
+            case "open":
+                return qsTr("Another file holds the same game. Save your changes there first.");
+            case "absent":
+                return qsTr("It may be on a card or a drive that was taken out. Put it back and save again: your changes are still here.");
+            case "busy":
+                return qsTr("It can only be open once. Go back to the other window.");
+            case "boxes":
+                return qsTr("The file that keeps them could not be opened. Nothing was changed.");
+            case "changed":
+                return qsTr("Its save is not the one that was opened, so nothing was written. Open it again to move your Pokémon.");
+            case "unfinished":
+                //: %1 is the names of files.
+                return qsTr("Your last changes did not reach %1. No Pokémon is lost: when you open the game, those that did not arrive are in its options, and those that you also have elsewhere are marked.").arg(root.saves);
+            default:
+                return qsTr("Nothing was written. No Pokémon is lost.");
+            }
+        }
+    }
+
+    DialogButtons {
+        width: parent.width
+        metrics: root.metrics
+        labels: [qsTr("OK")]
+        focusIndex: 0
+    }
+}

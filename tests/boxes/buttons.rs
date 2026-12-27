@@ -4,16 +4,16 @@ use std::error::Error as StdError;
 use std::sync::mpsc::{self, Receiver};
 use std::time::Duration;
 
-use hearth_boxes::desk::Page;
-use hearth_boxes::files::Directories;
-use hearth_boxes::keeper::Keeper;
-use hearth_boxes::table::{News, Outcome, Table as Window};
-use hearth_controller::buttons::{
+use bathynomos_boxes::desk::Page;
+use bathynomos_boxes::files::Directories;
+use bathynomos_boxes::keeper::Keeper;
+use bathynomos_boxes::table::{News, Outcome, Table as Window};
+use bathynomos_controller::buttons::{
     Button::{self, *},
     Device,
 };
-use hearth_controller::{Change, Heard};
-use hearth_design::text_entry::{Arrangement, Input, Phase};
+use bathynomos_controller::{Change, Heard};
+use bathynomos_design::text_entry::{Arrangement, Input, Phase};
 
 use crate::table::{Table, TestFamily};
 

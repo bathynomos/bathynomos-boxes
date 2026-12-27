@@ -5,9 +5,9 @@ use std::sync::mpsc::{self, Receiver, Sender};
 use std::time::Instant;
 use std::{fs, io, mem, thread};
 
-use hearth_controller::buttons::{Button, Buttons, Device, Repeat};
-use hearth_controller::{Change, Hand, Heard};
-use hearth_design::text_entry::{Arrangement, Input};
+use bathynomos_controller::buttons::{Button, Buttons, Device, Repeat};
+use bathynomos_controller::{Change, Hand, Heard};
+use bathynomos_design::text_entry::{Arrangement, Input};
 use tracing::warn;
 
 use crate::desk::{Boundary, Desk, Kept, Page, text_button};

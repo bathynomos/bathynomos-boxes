@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 /// <summary>The evolutions that the games only grant to a creature that is traded.</summary>
 internal sealed record TradeEvolution(ushort Species, byte Form, int UsedItem)

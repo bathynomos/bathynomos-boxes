@@ -7,7 +7,7 @@
 
 #include "rust/cxx.h"
 
-namespace hearth::boxes {
+namespace bathynomos::boxes {
 
 class Desk;
 struct DeskSetup;
@@ -37,4 +37,4 @@ std::unique_ptr<Window> newWindow(Desk &desk);
 // Shows the interface in this language. The data must outlive the application.
 void installTranslation(::rust::Slice<const std::uint8_t> translation);
 
-} // namespace hearth::boxes
+} // namespace bathynomos::boxes

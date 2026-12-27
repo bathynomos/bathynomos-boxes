@@ -22,7 +22,7 @@ const BACKUPS: &str = "backups";
 const ORIGINS: &str = "origins.json";
 /// How many changes can be taken back by hand.
 const KEPT_BACKUPS: usize = 30;
-const STAGED: &str = ".hearth-boxes";
+const STAGED: &str = ".bathynomos-boxes";
 
 /// Nothing is written when one of these comes back from [`Vault::write`].
 #[derive(Debug, Error)]
@@ -712,11 +712,15 @@ mod tests {
         assert_eq!(files.contents()?, ["old", "old"]);
 
         // What is left of it does not hinder the next change, even if it cannot be written to.
-        fs::write(files.path(".two.0123456789abcdef.hearth-boxes"), "")?;
+        fs::write(files.path(".two.0123456789abcdef.bathynomos-boxes"), "")?;
         let changes = [files.change("two", "new")];
         files.vault()?.write("1".to_owned(), &changes)?;
         assert_eq!(files.contents()?, ["old", "new"]);
-        assert!(!files.path(".two.0123456789abcdef.hearth-boxes").exists());
+        assert!(
+            !files
+                .path(".two.0123456789abcdef.bathynomos-boxes")
+                .exists()
+        );
         Ok(())
     }
 

@@ -1,8 +1,8 @@
 //! Names a creature of the player, or one of their boxes, with the on-screen keyboard.
 
-use hearth_controller::buttons::Button;
-use hearth_design::navigation::Direction;
-use hearth_design::text_entry::{
+use bathynomos_controller::buttons::Button;
+use bathynomos_design::navigation::Direction;
+use bathynomos_design::text_entry::{
     self, Arrangement, Charset, Input, Kind, Limit, Reply, Request, TextEntry,
 };
 
@@ -76,7 +76,8 @@ impl Naming {
             self.refusal = None;
         }
         let name = match self.entry.handle(now_ms, input) {
-            Reply::Nothing => return None,
+            // A keyboard that fills its page has no other side.
+            Reply::Nothing | Reply::SideChanged => return None,
             Reply::Boundary(direction) => return Some(Wish::Nudge(Boundary(direction))),
             Reply::Arranged(arrangement) => return Some(Wish::Arrange(arrangement)),
             Reply::Done(name) if name != self.former => Some(name),

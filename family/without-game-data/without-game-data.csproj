@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <RootNamespace>Hearth.Boxes.WithoutGameData</RootNamespace>
+    <RootNamespace>BathynomOS.Boxes.WithoutGameData</RootNamespace>
   </PropertyGroup>
 </Project>

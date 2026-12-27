@@ -1,6 +1,6 @@
 //! The `BoxIcons` QML singleton, which serves `crate::icons`.
 
-#[cxx_qt::bridge(namespace = "hearth::boxes")]
+#[cxx_qt::bridge(namespace = "bathynomos::boxes")]
 pub mod ffi {
     // SAFETY: a type from cxx-qt-lib, declared with the header that defines
     // it.
