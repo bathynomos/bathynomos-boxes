@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 /// <summary>Why a creature cannot have a name.</summary>
 internal enum NameRefusal

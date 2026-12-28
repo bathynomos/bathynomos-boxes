@@ -1,6 +1,6 @@
 //! Sorts a box, or all those of a side, once the player has seen what it gives.
 
-use hearth_controller::buttons::Button;
+use bathynomos_controller::buttons::Button;
 
 use super::search::beside;
 use super::step;

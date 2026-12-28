@@ -2,10 +2,10 @@ using System.Buffers.Binary;
 using System.Globalization;
 using System.IO.Compression;
 using System.Text;
-using Hearth.Boxes.Family.Pictures;
+using BathynomOS.Boxes.Family.Pictures;
 using Xunit;
 
-namespace Hearth.Boxes.Family.Tests;
+namespace BathynomOS.Boxes.Family.Tests;
 
 public sealed class PicturesTests : IDisposable
 {

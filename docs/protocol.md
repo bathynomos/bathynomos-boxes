@@ -1,6 +1,6 @@
 # Protocol
 
-The application starts `hearth-boxes-family` and writes one request per line on its input. The program writes one answer per line on its output, in the same order. Both are JSON in UTF-8, and bytes are in base64. The program ends when its input closes.
+The application starts `bathynomos-boxes-family` and writes one request per line on its input. The program writes one answer per line on its output, in the same order. Both are JSON in UTF-8, and bytes are in base64. The program ends when its input closes.
 
 An answer has a single field, named after what it holds. When the request fails it is `error`, in English and for the log: the application words its own messages.
 

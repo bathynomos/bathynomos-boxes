@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <AssemblyName>hearth-boxes-family-tests</AssemblyName>
-    <RootNamespace>Hearth.Boxes.Family.Tests</RootNamespace>
+    <AssemblyName>bathynomos-boxes-family-tests</AssemblyName>
+    <RootNamespace>BathynomOS.Boxes.Family.Tests</RootNamespace>
     <IsPackable>false</IsPackable>
   </PropertyGroup>
   <ItemGroup>

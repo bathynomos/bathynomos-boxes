@@ -2,7 +2,7 @@ using System.Buffers.Binary;
 using System.Text;
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family.Tests;
+namespace BathynomOS.Boxes.Family.Tests;
 
 /// <summary>Games of the first two generations that hold nothing but one small picture, laid out as the real ones.</summary>
 internal static class MadeUpCartridge

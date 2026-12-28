@@ -1,7 +1,7 @@
-#include "hearth-boxes/window.h"
+#include "bathynomos-boxes/window.h"
 
-#include "hearth-boxes/src/bridge/desk.cxxqt.h"
-#include "hearth-boxes/src/bridge/window.cxx.h"
+#include "bathynomos-boxes/src/bridge/desk.cxxqt.h"
+#include "bathynomos-boxes/src/bridge/window.cxx.h"
 
 #include <QtCore/QCoreApplication>
 #include <QtCore/QLocale>
@@ -14,11 +14,11 @@
 
 #include <utility>
 
-namespace hearth::boxes {
+namespace bathynomos::boxes {
 
 namespace {
 
-Q_LOGGING_CATEGORY(lcWindow, "hearth.boxes.window")
+Q_LOGGING_CATEGORY(lcWindow, "bathynomos.boxes.window")
 
 } // namespace
 
@@ -34,7 +34,7 @@ bool Window::open()
 {
     setInitialProperties({ { QStringLiteral("desk"), QVariant::fromValue(&m_desk) } });
     setGeometry(screen()->geometry());
-    loadFromModule("Hearth.Boxes", "Main");
+    loadFromModule("BathynomOS.Boxes", "Main");
     if (!rootObject()) {
         for (const QQmlError &error : errors()) {
             qCCritical(lcWindow) << error;
@@ -73,4 +73,4 @@ void installTranslation(::rust::Slice<const std::uint8_t> translation)
     }
 }
 
-} // namespace hearth::boxes
+} // namespace bathynomos::boxes

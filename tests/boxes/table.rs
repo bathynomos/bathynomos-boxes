@@ -3,12 +3,12 @@
 use std::fs;
 use std::path::PathBuf;
 
-use hearth_boxes::family::{
+use bathynomos_boxes::family::{
     Alphabet, Answer, Book, BookBox, BookSlot, Bytes, Checkup, Creature, Departure, Description,
     Error, Evolution, Family, Move, NameRefusal, Refusal, Request, Return, Trait, Verdict,
 };
-use hearth_boxes::session::{self, COLLECTION, Session};
-use hearth_boxes::vault::Vault;
+use bathynomos_boxes::session::{self, COLLECTION, Session};
+use bathynomos_boxes::vault::Vault;
 use serde::{Deserialize, Serialize};
 use tempfile::TempDir;
 

@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 /// <summary>
 /// A save of generation 4 holds the game twice, in two blocks each: the last save and the one before, which the game

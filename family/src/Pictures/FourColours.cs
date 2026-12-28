@@ -1,4 +1,4 @@
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>The pictures of the first two generations: four colours, drawn on a white page.</summary>
 internal static class FourColours

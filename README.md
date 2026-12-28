@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hearth Boxes
+# BathynomOS Boxes
 
 **One home for the creatures you caught, across your games.**
 
@@ -12,12 +12,12 @@ Open your saves, move your team, keep everyone.
 
 </div>
 
-Some games let you collect hundreds of creatures, which then stay behind in an old save. Hearth Boxes reads the saves of twelve of these games, or pairs of games, over five generations. It gives you boxes of your own, and moves creatures between them and your games.
+Some games let you collect hundreds of creatures, which then stay behind in an old save. BathynomOS Boxes reads the saves of twelve of these games, or pairs of games, over five generations. It gives you boxes of your own, and moves creatures between them and your games.
 
-It is made for [Hearth](https://github.com/hearth-console/hearth), a console system for the PC, and also runs on its own on a 64-bit Linux PC. A controller is enough for everything, and it never needs a network.
+It is made for [BathynomOS](https://github.com/bathynomos/bathynomos), a console system for the PC, and also runs on its own on a 64-bit Linux PC. A controller is enough for everything, and it never needs a network.
 
 > [!IMPORTANT]
-> Hearth Boxes is in development, and **no save from a real playthrough has been tried yet**, only saves made for the tests. Keep a copy of yours. There is nothing to download: for now, you [build it from source](#build).
+> BathynomOS Boxes is in development, and **no save from a real playthrough has been tried yet**, only saves made for the tests. Keep a copy of yours. There is nothing to download: for now, you [build it from source](#build).
 
 ## What it does
 
@@ -38,7 +38,7 @@ It is made for [Hearth](https://github.com/hearth-console/hearth), a console sys
 |---|---|
 | **Works today,** in automated tests | Reading and writing the saves of generations 1 to 5, moving, searching, sorting, naming, evolving, checking and editing |
 | **Next** | Trying it with real playthroughs |
-| **Later** | Installing it from Hearth |
+| **Later** | Installing it from BathynomOS |
 
 ## Build
 
@@ -46,15 +46,15 @@ It needs Rust, Qt 6.8 with its Linguist tools, clang, the development files of l
 
 ```sh
 dotnet publish family/src -r linux-x64 -o out
-cargo run -- --family out/hearth-boxes-family
+cargo run -- --family out/bathynomos-boxes-family
 ```
 
-The first time, it asks for the folder of your saves. Put your games in the same folder to see pictures of the creatures: they are read from your games, and none come with Hearth Boxes. Without them, creatures show by name.
+The first time, it asks for the folder of your saves. Put your games in the same folder to see pictures of the creatures: they are read from your games, and none come with BathynomOS Boxes. Without them, creatures show by name.
 
 [How the parts fit together](docs/protocol.md) and the [decision records](docs/adr) explain the code. Before changing it, read the [working rules](AGENTS.md).
 
 ## Licence
 
-Hearth Boxes is free software under the [GPL-3.0-or-later](LICENSE). Third-party parts keep their own licences, recorded in [REUSE.toml](REUSE.toml). It reads and writes saves with [PKHeX.Core](https://github.com/kwsch/PKHeX), under the GPL-3.0.
+BathynomOS Boxes is free software under the [GPL-3.0-or-later](LICENSE). Third-party parts keep their own licences, recorded in [REUSE.toml](REUSE.toml). It reads and writes saves with [PKHeX.Core](https://github.com/kwsch/PKHeX), under the GPL-3.0.
 
 It is an independent project, not affiliated with any game maker. It comes without games, saves or pictures from them. The captures show saves made up for them. Product names belong to their owners.

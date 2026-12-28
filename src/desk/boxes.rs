@@ -2,7 +2,7 @@
 
 use std::collections::BTreeMap;
 
-use hearth_controller::buttons::Button;
+use bathynomos_controller::buttons::Button;
 
 use super::sort::is_sortable;
 use crate::keeper::{Order, Question};

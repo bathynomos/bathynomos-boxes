@@ -1,7 +1,7 @@
 using System.Buffers.Binary;
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family.Tests;
+namespace BathynomOS.Boxes.Family.Tests;
 
 public class SaveBookTests
 {

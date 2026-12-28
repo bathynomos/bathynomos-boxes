@@ -1,19 +1,19 @@
 //! The window (`cpp/window.h`).
 
+use bathynomos_controller::Heard;
 use cxx::UniquePtr;
 use cxx_qt::Threading;
-use hearth_controller::Heard;
 
 use crate::bridge::desk::{self, ffi::Desk};
 use crate::table::Table;
 
-#[cxx::bridge(namespace = "hearth::boxes")]
+#[cxx::bridge(namespace = "bathynomos::boxes")]
 mod ffi {
     // SAFETY: declared with the header that defines them; `installTranslation`
     // gives the application a translator, whose data lasts as long as the
     // program.
     unsafe extern "C++" {
-        include!("hearth-boxes/window.h");
+        include!("bathynomos-boxes/window.h");
         type Desk = crate::bridge::desk::ffi::Desk;
         type Window;
 

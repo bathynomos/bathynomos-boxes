@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family.Tests;
+namespace BathynomOS.Boxes.Family.Tests;
 
 /// <summary>What happens to one creature on its way, case by case.</summary>
 public class JourneyTests

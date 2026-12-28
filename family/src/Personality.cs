@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 /// <summary>
 /// The number that generations 3 and 4 read the nature, the gender, the ability, the colour and the letter of a

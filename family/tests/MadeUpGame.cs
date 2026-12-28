@@ -1,7 +1,7 @@
 using System.Buffers.Binary;
 using System.Text;
 
-namespace Hearth.Boxes.Family.Tests;
+namespace BathynomOS.Boxes.Family.Tests;
 
 /// <summary>Games that hold nothing but pictures of three pixels, laid out as the real ones.</summary>
 internal static class MadeUpGame

@@ -1,4 +1,4 @@
-//! The Phosphor icons that `Hearth.Design` does not have.
+//! The Phosphor icons that `BathynomOS.Design` does not have.
 
 /// The path data of an icon; empty for a name without one.
 pub fn path(name: &str) -> &'static str {

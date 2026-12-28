@@ -1,6 +1,6 @@
 //! Every creature of the boxes that are side by side, sorted and filtered.
 
-use hearth_controller::buttons::Button;
+use bathynomos_controller::buttons::Button;
 
 use super::{step, tile};
 use crate::family::Description;

@@ -1,4 +1,4 @@
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>
 /// Which bank has the picture of a creature. No table of the games says it: they compare the number that the creature has

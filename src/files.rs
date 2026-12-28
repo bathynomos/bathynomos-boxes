@@ -3,7 +3,7 @@
 use std::env;
 use std::path::PathBuf;
 
-const DIRECTORY: &str = "hearth-boxes";
+const DIRECTORY: &str = "bathynomos-boxes";
 
 #[derive(Debug, Clone)]
 pub struct Directories {

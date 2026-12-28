@@ -1,6 +1,6 @@
 //! All that is known about a creature, one after the other.
 
-use hearth_controller::buttons::Button;
+use bathynomos_controller::buttons::Button;
 
 use super::{Page, step};
 use crate::session::{Elsewhere, Place};

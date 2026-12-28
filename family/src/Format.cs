@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 /// <summary>How the games of one generation write a creature.</summary>
 internal static class Format

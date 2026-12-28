@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 /// <summary>
 /// Generations 1 and 2 keep creatures in lists: how many there are, a mark for each, then the creatures. The marks are

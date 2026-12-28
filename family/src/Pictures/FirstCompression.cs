@@ -1,4 +1,4 @@
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>The compression of the games of generation 1, bit by bit from the highest.</summary>
 internal sealed class FirstCompression

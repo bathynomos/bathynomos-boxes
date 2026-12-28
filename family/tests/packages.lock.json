@@ -98,7 +98,7 @@
           "xunit.extensibility.core": "[2.9.3]"
         }
       },
-      "hearth-boxes-family": {
+      "bathynomos-boxes-family": {
         "type": "Project",
         "dependencies": {
           "PKHeX.Core": "[26.12.2, )"

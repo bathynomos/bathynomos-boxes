@@ -1,7 +1,7 @@
 using System.Runtime.CompilerServices;
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family;
+namespace BathynomOS.Boxes.Family;
 
 /// <summary>What is looked at to tell whether a real game could have made a creature.</summary>
 internal enum Point

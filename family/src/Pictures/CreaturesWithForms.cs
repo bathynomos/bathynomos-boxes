@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace Hearth.Boxes.Family.Pictures;
+namespace BathynomOS.Boxes.Family.Pictures;
 
 /// <summary>
 /// The creatures of generation 4 that have several forms. Their games keep them in an archive of their own, whose layout

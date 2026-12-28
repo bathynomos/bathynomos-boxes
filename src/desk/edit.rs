@@ -1,6 +1,6 @@
 //! What the player changes on a creature, when their profile allows it.
 
-use hearth_controller::buttons::Button;
+use bathynomos_controller::buttons::Button;
 
 use super::step;
 use crate::family::{Description, Move, Trait};

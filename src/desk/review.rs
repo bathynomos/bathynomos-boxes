@@ -1,6 +1,6 @@
 //! The page that shows what saving will do.
 
-use hearth_controller::buttons::Button;
+use bathynomos_controller::buttons::Button;
 
 use super::step;
 
