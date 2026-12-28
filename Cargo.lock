@@ -101,6 +101,7 @@ dependencies = [
 [[package]]
 name = "bathynomos-controller"
 version = "0.0.0"
+source = "git+https://github.com/bathynomos/bathynomos?rev=ec29c98fbfd29f1326d5a9f459b867e7c0e6873b#ec29c98fbfd29f1326d5a9f459b867e7c0e6873b"
 dependencies = [
  "gilrs",
  "tracing",
@@ -109,6 +110,7 @@ dependencies = [
 [[package]]
 name = "bathynomos-design"
 version = "0.0.0"
+source = "git+https://github.com/bathynomos/bathynomos?rev=ec29c98fbfd29f1326d5a9f459b867e7c0e6873b#ec29c98fbfd29f1326d5a9f459b867e7c0e6873b"
 dependencies = [
  "bathynomos-qt-build",
  "cxx",
@@ -116,11 +118,13 @@ dependencies = [
  "cxx-qt-build",
  "cxx-qt-lib",
  "serde",
+ "unicode-normalization",
 ]
 
 [[package]]
 name = "bathynomos-linguist"
 version = "0.0.0"
+source = "git+https://github.com/bathynomos/bathynomos?rev=ec29c98fbfd29f1326d5a9f459b867e7c0e6873b#ec29c98fbfd29f1326d5a9f459b867e7c0e6873b"
 dependencies = [
  "anyhow",
  "roxmltree",
@@ -130,6 +134,7 @@ dependencies = [
 [[package]]
 name = "bathynomos-qt-build"
 version = "0.0.0"
+source = "git+https://github.com/bathynomos/bathynomos?rev=ec29c98fbfd29f1326d5a9f459b867e7c0e6873b#ec29c98fbfd29f1326d5a9f459b867e7c0e6873b"
 dependencies = [
  "bathynomos-linguist",
  "cc",
