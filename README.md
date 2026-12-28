@@ -10,9 +10,9 @@
 
 </div>
 
-Some games let you collect hundreds of creatures, which then stay behind in an old save. Boxes reads the saves of these games, over five generations, gives you boxes of your own, and moves creatures between them and your games.
+Some games let you collect hundreds of creatures, which then stay behind in an old save. Boxes reads the saves of twelve of these games, or pairs of games, over five generations, gives you boxes of your own, and moves creatures between them and your games.
 
-It is made for [BathynomOS](https://github.com/bathynomos/bathynomos), which turns a PC into a game console, and also runs without it on Linux. A controller is enough for everything, and it never needs a network.
+It is made for [BathynomOS](https://github.com/bathynomos/bathynomos), which turns a PC into a game console, and also runs without it on a 64-bit Linux PC, in English and French. A controller is enough for everything, and it never needs a network.
 
 > [!IMPORTANT]
 > Boxes is in development, with nothing to download yet: you can [build it from source](#build). It has only read saves made for its tests so far, so keep a copy of yours.
