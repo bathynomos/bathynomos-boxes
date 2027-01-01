@@ -50,7 +50,9 @@ jobs:
             echo "[patch.\"$bathynomos\"]"
             grep --only-matching --extended-regexp "^bathynomos-[a-z-]+ = \{ git = \"$bathynomos\"" Cargo.toml |
               cut --delimiter=' ' --fields=1 |
-              while read -r crate; do echo "$crate.path = \"$RUNNER_TEMP/bathynomos/crates/$crate\""; done
+              while read -r crate; do
+                for directory in "$RUNNER_TEMP"/bathynomos/*/"$crate"; do echo "$crate.path = \"$directory\""; done
+              done
           } | tee "$RUNNER_TEMP/bathynomos.toml"
           cargo fetch --config "$RUNNER_TEMP/bathynomos.toml"
           if grep "git+$bathynomos" Cargo.lock; then
